@@ -312,7 +312,7 @@ The next step will be to identify the exact line items and terminology used by e
   - Kering: modest revenue growth with a substantial decline in margins
 - Kept the analysis focused on Revenue and Margins before moving to ROA and ROE analysis
 
-## 09/10/2026
+## 09 October 2026
 
 - Reviewed ROA and ROE calculations and results
 - Updated the 2020–2025 performance comparison to compare ROA and ROE between 2021 and 2025, due to missing 2019 data
@@ -321,7 +321,7 @@ The next step will be to identify the exact line items and terminology used by e
 - Identified a strong decline in Kering's profitability, decreasing returns for LVMH, and improving returns for Richemont
 - Validated the calculations and confirmed that missing ROA and ROE values for 2020 remained unchanged
 
-## 13/10/2026
+## 13 October 2026
 
 - Reviewed financial analysis results for LVMH, Kering and Richemont
 - Compared revenue growth, profit margins, ROA and ROE across the three companies
@@ -329,7 +329,7 @@ The next step will be to identify the exact line items and terminology used by e
 - Planned to add a separate Equity Attributable to Owners column while preserving the original Equity data
 - Prepared to collect the required equity figures before updating the ROE calculation
 
-## 14/10/2026
+## 14 October 2026
 
 - Added the **Equity Attributable to Owners** column to `financial-data.xlsx`
 - Updated the ROE calculation to use average equity attributable to the parent company's shareholders
@@ -338,3 +338,11 @@ The next step will be to identify the exact line items and terminology used by e
 - Updated `financial-concepts.md` to document the revised ROE methodology
 - Reviewed and expanded `financial-glossary.md` with equity-related terminology and corrected financial definitions
 - Kept the changes organised in separate commits
+
+### 8 December 2026
+
+- Completed the `financial-findings.md` documentation.
+- Documented the main financial findings for LVMH, Kering and Richemont.
+- Added limitations concerning reporting periods, accounting comparability and financial indicators.
+- Identified further investigation questions for each company and cross-company analysis.
+- Added a conclusion summarising the comparative financial performance of the three luxury groups.
