@@ -89,3 +89,4 @@ financial-analysis/
 - Work with data reported in different currencies
 - Create reproducible financial analyses
 - Build a portofolio project focused on financial data analysis
+
